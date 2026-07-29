@@ -1,0 +1,21 @@
+{
+  "short_name": "FindIt!",
+  "name": "FindIt! Lost & Found",
+  "icons": [
+    {
+      "src": "/android-icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/android-icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0f172a",
+  "theme_color": "#2563eb",
+  "display": "standalone",
+  "orientation": "portrait"
+}

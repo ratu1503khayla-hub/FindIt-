@@ -1,0 +1,6 @@
+{
+  "name": "FindIt!",
+  "description": "Aplikasi mobile modern FindIt! untuk melaporkan dan menemukan barang hilang dan ditemukan dengan Firebase auth, QR code, filter, dan panel admin.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
